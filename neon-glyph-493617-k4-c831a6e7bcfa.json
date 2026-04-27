@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "neon-glyph-493617-k4",
+  "private_key_id": "c831a6e7bcfab95a524f02a3c2671e99bbaac5e5",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC+7DyzQj3Jh7KH\nP0pWVduGot4Kjjk3/usR8JhYW02xoqXH+MY9BOkcf/9ny2eBTGrJZVQH7mR1Dq42\nN3thko+BEUSQ4eFOA4s8YHSb36vHS3vJXqxVPU2yaWJPykBSUqjRiYqvLLst2i9q\n1x9dJN02Vc5X8iEHAIwKKmuie4L7BytOBjizhpZ6Tc52Juqfwgo2PRKL/IufvRVf\ns34ow7fQvSdEuArlETNYy+ZIYui3WqcidhEy+CTqBEPIq3R7upgEfd+L3/Yy0MsR\nOyf9iBZjaM+cdfiTL9SIWitMllrRXob/6ekyW6jhbaqOig2XP4/4dS/DCT43/CmB\nFVQ5OF6JAgMBAAECggEAAgrK12wE9yvhZ/rwU54VfAov79L3n7a1UvrM1l0bpqPD\nvDDYBf0QdUKVO8n8MHDdz4uq627MWkgu6tuLEU8dA9docVhJLalyCtJJTQWGc9pF\n17CQjVTbiOYBrDLQn1DNB3i+KAOFeQcVbMIiTr+/Mf6W92/alJWX6d/sSM+jZgX3\n3ygiZol3TXCYlG1OW0KQCD52G2tYXYeh7P1ESYqGF/MxB672a6iEH58st0aJKoFZ\nlzbX7auXdxY5FyL9ikLQv3iYdOGi8vl89TUUo7bxAbbVUciWR/FWlcNdlQaCqROm\nN+YYAqYb/u9oPknXAkLiqXLHElh5I9OL0S1es3qG9QKBgQDpGvtmz9Yux7LWuN3X\nQ52AyiwMSeins/CpirMIi7ExRlSSlnnc+Dbctg5a0i5qvN/mrr/U0+rM65WGO6en\nQi9BDqK7/QHVJOHHt29Pr0XUgw8T5wqiwBrcyHTz+PSC1Mq6tzHHfN7s0XEgN+v3\nxLLCaNSZ2DxPHxxKxEjVIAebcwKBgQDRrKYwOqdVePElYUxxAfg95dxO+Zq5mrn+\nxw3e2/RZFXFaS6TCsnH5GJa2Bl07f5YbLc0w3NqIURR5IONq5WuQjmGOYqU4kZvG\nHBCOnJAlJuQhAcdXF4MQLjObPyXK/Y9O0qXnvL9UVNxWl5dnOTUvT47d0KxBJ/ZG\n6xwnJG2XEwKBgQDAmoC61GN+R5anABycbsvGzEVU6gSH/I+PJoEDQJjpw9jBPf/2\n6kg6WVrHA/9CRkkiC6WJLohFRSpIvSWrd24f7P3dIhHPkSfUouYgCwxBqQBeS3po\nOx526lJn+33cVAImAJPq5mwzdGJqYopgMHAbXg68BwTdwzDXPhOHtW1TrQKBgCRL\nDjkq7ewNkzA1N1YYUS/lqczBx9Z4wdkn+26oBBOncod+sHZDDRdg+jVnxJuX6hOq\nSeo7UFhoMHMHDlZif8v12U0cJh00lxIjqXoF/61une5YsHiSyUzzslsdAx2v5i5u\np+kE8tlWFw2mD77+WAZobwJWLHrav/Zmm+jqlU2hAoGBANDoroghIWdrKD+yUagW\nQqDUtbUrF3dMemSqO6JEn3uPArcofPJQ65Pzum07+CIKJNw9Mb6uOTbH/GnEejEW\n21VHI4zLB/rDpZ2yEfEU2GzD/IBAQi2mpP2l3rcpjuWGieTTu7feXFrSY1PH7lF7\nnfkgjpD1FeGUc4Ifpg3S9KQ1\n-----END PRIVATE KEY-----\n",
+  "client_email": "warehouse-server@neon-glyph-493617-k4.iam.gserviceaccount.com",
+  "client_id": "108789324956925358463",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/warehouse-server%40neon-glyph-493617-k4.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
